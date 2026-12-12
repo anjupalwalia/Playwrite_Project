@@ -1,7 +1,9 @@
 node_modules/
-dist/
-playwright-report/
 test-results/
-
-# Local authentication state
-auth.json
+playwright-report/
+playwright/.cache/
+playwright/.auth/
+blob-report/
+.env
+.env.*
+!.env.example
